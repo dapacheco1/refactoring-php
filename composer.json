@@ -1,0 +1,17 @@
+{
+    "name": "apacheco/refactoring-php",
+    "description": "refactoring file",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "apacheco"
+        }
+    ],
+    "require": {}
+}
